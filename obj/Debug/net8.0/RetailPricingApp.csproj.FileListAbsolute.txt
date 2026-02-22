@@ -1,0 +1,7 @@
+C:\Users\santa\Downloads\RetailPricingApp\obj\Debug\net8.0\RetailPricingApp.csproj.AssemblyReference.cache
+C:\Users\santa\Downloads\RetailPricingApp\obj\Debug\net8.0\RetailPricingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\santa\Downloads\RetailPricingApp\obj\Debug\net8.0\RetailPricingApp.AssemblyInfoInputs.cache
+C:\Users\santa\Downloads\RetailPricingApp\obj\Debug\net8.0\RetailPricingApp.AssemblyInfo.cs
+C:\Users\santa\Downloads\RetailPricingApp\obj\Debug\net8.0\RetailPricingApp.csproj.CoreCompileInputs.cache
+C:\Users\santa\Downloads\RetailPricingApp\obj\Debug\net8.0\RetailPricingApp.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\santa\Downloads\RetailPricingApp\obj\Debug\net8.0\RetailPricingApp.MvcApplicationPartsAssemblyInfo.cache
